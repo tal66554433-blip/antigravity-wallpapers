@@ -1,31 +1,59 @@
 const wallpapers = [
   {
     id: 1,
-    title: 'יער טרופי',
-    category: 'nature',
-    url: './public/wallpapers/nature.png',
-    description: 'קרני שמש חודרות מבעד לעלווה ביער טרופי עבות.'
+    title: 'בת האש ובן',
+    category: 'cartoons',
+    url: 'https://drive.google.com/uc?export=download&id=1gWbTVvLYQ5dX_E2YzZlwZNsShchnKgfn',
+    description: 'רקע מרהיב של אלמנט האש והמים.'
   },
   {
     id: 2,
-    title: 'זרימה מופשטת',
-    category: 'abstract',
-    url: './public/wallpapers/abstract.png',
-    description: 'שילוב יוקרתי של כחול עמוק וזהב בתנועה נוזלית.'
+    title: "בלו וג'ול (ריו) 2",
+    category: 'movies',
+    url: 'https://drive.google.com/uc?export=download&id=1myZisjObrHDJsgX9zdqYZMhgJiBhRylH',
+    description: 'צמד התוכים הכחולים מתוך הסרט ריו בסצנה צבעונית.'
   },
   {
     id: 3,
-    title: 'ערפילית קוסמית',
-    category: 'space',
-    url: './public/wallpapers/space.png',
-    description: 'מבט אל מעמקי החלל, צבעים חיים ואינספור כוכבים.'
+    title: 'בן וגוון',
+    category: 'cartoons',
+    url: 'https://drive.google.com/uc?export=download&id=1fnY9cbKozk1PQnLs456xP97Gxe5FqkKX',
+    description: 'בן וגוון מתוך הסדרה בן 10.'
   },
   {
     id: 4,
-    title: 'גיאומטריה ניאון',
-    category: 'amoled',
-    url: './public/wallpapers/amoled.png',
-    description: 'רקע שחור מושלם עם קווים גיאומטריים זוהרים בטכנולוגיית AMOLED.'
+    title: "בלו וג'ול (ריו) 1",
+    category: 'movies',
+    url: 'https://drive.google.com/uc?export=download&id=16_1dnBx4rwt-NuX3tDZIWbTgKfn3F0xV',
+    description: 'בלו וגול ברגע של רומנטיקה טרופית.'
+  },
+  {
+    id: 5,
+    title: 'גוני ומייביס 1',
+    category: 'movies',
+    url: 'https://drive.google.com/uc?export=download&id=1oSotmPo5p2OqmNbAZiir7fF7-Zr3Eci3',
+    description: 'מתוך מלון טרנסילבניה.'
+  },
+  {
+    id: 6,
+    title: 'גוני ומייביס 2',
+    category: 'movies',
+    url: 'https://drive.google.com/uc?export=download&id=1KVeO1wnRx_17nxpZAOPicwLyri2s_P1L',
+    description: 'עוד רגע קסום ממלון טרנסילבניה.'
+  },
+  {
+    id: 7,
+    title: 'גוון וטרנט',
+    category: 'cartoons',
+    url: 'https://drive.google.com/uc?export=download&id=17AT5-7bzzrGdcr6fKwYWMwiDS6GualAq',
+    description: 'מתוך אי-שרדות.'
+  },
+  {
+    id: 8,
+    title: 'גרו והמיניונים',
+    category: 'movies',
+    url: 'https://drive.google.com/uc?export=download&id=1su8njqy32PICpq1guti6yy5MhFEe367u',
+    description: 'הנבל האהוב עלינו והחברים הצהובים שלו.'
   }
 ];
 
