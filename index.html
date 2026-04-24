@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Wallpapers | רקעים באיכות מלאה</title>
+    <meta name="description" content="הורד רקעים מדהימים לנייד באיכות 4K ו-8K. גלריית רקעים יוקרתית בחינם.">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">ANTIGRAVITY</div>
+            <nav>
+                <!-- Space for future links -->
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1>רקעים שמרימים את הסטייל.</h1>
+            <p>גלריה curated של רקעים לנייד באיכות מלאה. מותאם במיוחד למסכי AMOLED ורזולוציות גבוהות.</p>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">הכל</button>
+                <button class="filter-btn" data-category="nature">טבע</button>
+                <button class="filter-btn" data-category="abstract">מופשט</button>
+                <button class="filter-btn" data-category="space">חלל</button>
+                <button class="filter-btn" data-category="amoled">AMOLED</button>
+            </div>
+        </section>
+
+        <main class="wallpaper-grid" id="wallpaper-grid">
+            <!-- Wallpapers will be injected here -->
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="wallpaper-modal">
+        <button class="close-modal">&times;</button>
+        <div class="modal-content">
+            <img src="" alt="" class="modal-img" id="modal-img">
+            <div class="modal-details">
+                <h2 id="modal-title">שם הרקע</h2>
+                <p id="modal-desc" style="color: var(--text-secondary); margin: 1rem 0 2rem;">איכות מלאה 8K. מותאם לכל מכשירי הסמארטפון.</p>
+                <a href="" download class="download-btn" id="modal-download">
+                    <span>הורד באיכות מלאה</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
